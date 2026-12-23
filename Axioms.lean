@@ -1,0 +1,27 @@
+import Kata
+open Kata Kata.System
+#print axioms down_only_acyclic
+#print axioms trace
+#print axioms imported_not_traced
+#print axioms taint
+#print axioms unbless_on_change
+#print axioms repin_needs_new_sig
+#print axioms unbless_any_change
+#print axioms one_owner
+#print axioms override_breaks_fix_low
+#print axioms no_imports
+#print axioms Kata.Examples.good_wf
+#print axioms proof_at_its_layer
+#print axioms untrusted_generator
+#print axioms Kata.Examples.good_genCheck
+#print axioms used_has_placement
+#print axioms no_provenance_fails_trace
+#print axioms dangling_fails_trace
+#print axioms imported_placement_fails_trace
+#print axioms placement_traces
+#print axioms Kata.Merkle.content_id_changes_on_input_change
+#print axioms unbless_on_change_ni
+#print axioms unbless_upstream
+#print axioms Kata.System.role_traces
+#print axioms Kata.System.unbound_role_fails
+#print axioms Kata.System.asset_traces
